@@ -1,0 +1,18 @@
+react js:
+component:
+
+class based component:
+function based component: 16 ->
+
+
+component name must starts with cap
+
+rafc
+
+src:
+components:
+ Header.jsx
+ Footer.jsx
+ Content.jsx
+
+App.js 
