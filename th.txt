@@ -16,3 +16,8 @@ components:
  Content.jsx
 
 App.js 
+
+array:
+loop for loop : *
+forEach: void --> no return
+map: new array:
